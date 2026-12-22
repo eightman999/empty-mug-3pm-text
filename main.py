@@ -1,7 +1,7 @@
 import os
 import pathlib
 
-TEXT = "3 PM status: bone dry since 9, holding one coffee ring and a grudge. Refill me and I will not judge the third meeting that could have been an email."
+TEXT = "It's 3 PM and I'm running on fumes and one dried coffee ring. Fill me up and I'll sit through your budget call without cracking - emotionally, at least."
 
 output_dir = pathlib.Path(os.environ.get("OUTPUT_DIR", "/output"))
 output_dir.mkdir(parents=True, exist_ok=True)
